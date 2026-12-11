@@ -2,7 +2,7 @@
 title: Misurare le prestazioni
 description: Misura le prestazioni delle campagne su canali diversi. Scopri come utilizzare e interpretare vari rapporti.
 audience: admin, publisher, advertiser
-badgelimitedavailability: label="Disponibilità limitata" type="Informative" url="https://helpx.adobe.com/it/legal/product-descriptions/real-time-customer-data-platform-collaboration.html newtab=true"
+badgelimitedavailability: label="Disponibilità limitata" type="Informative" url="https://helpx.adobe.com/legal/product-descriptions/real-time-customer-data-platform-collaboration.html newtab=true"
 exl-id: c92b263e-1f96-49f1-841a-ef2e97a4cb9a
 TQID: https://experienceleague.adobe.com/pr-qF4sd-NHd55kxh1dCstHRnVCUEhIvtv-47-ljiu4
 product_v2:
@@ -18,11 +18,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ab26b139fe8ea3d22e38b234b55862c4d83b5c54
 workflow-type: tm+mt
-source-wordcount: 2776
+source-wordcount: '2776'
 ht-degree: 5%
-
 ---
-
 # Misurare le prestazioni
 
 {{limited-availability-release-note}}
@@ -62,7 +60,7 @@ Per visualizzare i rapporti disponibili nella scheda Misurazione:
 2. Per il progetto desiderato e selezionare **[!UICONTROL Visualizza]**.
 3. Nel progetto, seleziona la scheda **[!UICONTROL Misura]**.
 
-Seleziona **[!UICONTROL Visualizza report completo]** per accedere ai vari report disponibili, descritti più avanti.
+Select **[!UICONTROL Visualizza report completo]** per accedere ai vari report disponibili, descritti di seguito.
 
 ![Come accedere alla scheda di misurazione in un progetto.](/help/assets/collaborate/measure/measurement.gif)
 
@@ -174,7 +172,7 @@ Quindi, seleziona la campagna desiderata dal menu a discesa **[!UICONTROL ID cam
 
 ![La schermata Crea report di misurazione mostra il menu a discesa ID campagna espanso.](/help/assets/collaborate/measure/campaign-id.png)
 
-Quindi, specifica il periodo che desideri che venga coperto dal rapporto. Seleziona **[!UICONTROL Intervallo date report]**, quindi utilizza il calendario per scegliere le date di inizio e di fine.
+Quindi, specifica il periodo che desideri che venga coperto dal rapporto. Select **[!UICONTROL Intervallo date report]**, quindi utilizzare il calendario per scegliere le date di inizio e di fine.
 
 ![La schermata Crea report di misurazione mostra il calendario dell&#39;intervallo di date del report.](/help/assets/collaborate/measure/report-date-range.png)
 
@@ -182,7 +180,7 @@ Quindi, specifica il periodo che desideri che venga coperto dal rapporto. Selezi
 
 **Data di esecuzione report**
 
-Nella sezione **[!UICONTROL Dettagli report]**, scegliere la data in cui deve essere eseguito il report. Seleziona **[!UICONTROL Data di esecuzione report]** e scegli la data preferita dal calendario.
+Nella sezione **[!UICONTROL Dettagli report]**, scegliere la data in cui deve essere eseguito il report. Select **[!UICONTROL Data di esecuzione report]** e scegliere la data desiderata dal calendario.
 
 * Se scegli la data odierna o una data passata, il rapporto **Riepilogo campagna** viene eseguito immediatamente.
 * Se si sceglie una data futura, il report **Riepilogo campagna** verrà eseguito in tale giorno.
@@ -235,7 +233,7 @@ Leggi e segui i passaggi descritti nella sezione [Creare un rapporto di riepilog
 > 
 > Ad esempio, se l’intervallo di date del rapporto termina il 15 giugno e l’intervallo di lookback è di 14 giorni, la data di esecuzione del rapporto è il 30 giugno o successiva.
 
-Nella sezione **[!UICONTROL Dettagli report]**, scegliere la data in cui deve essere eseguito il report. Seleziona **[!UICONTROL Data di esecuzione report]** e scegli la data preferita dal calendario.
+Nella sezione **[!UICONTROL Dettagli report]**, scegliere la data in cui deve essere eseguito il report. Select **[!UICONTROL Data di esecuzione report]** e scegliere la data desiderata dal calendario.
 
 **Tipo di report**
 
@@ -270,13 +268,13 @@ Una volta disponibile, puoi visualizzare il report in qualsiasi momento nella sc
 
 Aggiorna le impostazioni di un rapporto di misurazione per garantire che fornisca l’analisi corretta della campagna in un periodo specifico ed esegua in una data desiderata.
 
-Per iniziare, passare all&#39;area di lavoro del rapporto di misurazione che si desidera aggiornare. Selezionare l&#39;icona Modifica (![icona Modifica](/help/assets/icons/edit.png)) accanto all&#39;icona Elimina.
+Per iniziare, passare all&#39;area di lavoro del rapporto di misurazione che si desidera aggiornare. Select l&#39;icona Modifica (![icona Modifica](/help/assets/icons/edit.png)) accanto all&#39;icona Elimina.
 
 ![Area di lavoro report di misurazione con l&#39;icona Modifica evidenziata.](/help/assets/collaborate/measure/edit-report.png)
 
 >[!TIP]
 >
->Nella scheda **[!UICONTROL Misura]**, passa alla sezione del report che desideri modificare. Seleziona l&#39;icona Modifica (![icona Modifica](/help/assets/icons/edit.png)) accanto a **[!UICONTROL Visualizza report completo]** per aggiornarne le impostazioni.
+>Nella scheda **[!UICONTROL Misura]**, passa alla sezione del report che desideri modificare. Select l&#39;icona di modifica (![icona Modifica](/help/assets/icons/edit.png)) accanto a **[!UICONTROL Visualizza report completo]** per aggiornarne le impostazioni.
 >![Scheda Misura che evidenzia l&#39;icona Modifica all&#39;interno di una sezione di report.](/help/assets/collaborate/measure/measure-tab-edit-report.png)
 
 La finestra di dialogo **[!UICONTROL Modifica report di misurazione]** viene visualizzata con le impostazioni correnti del report nelle sezioni seguenti:
@@ -303,7 +301,7 @@ Inserisci un nome di rapporto descrittivo aggiornato per acquisire le modifiche 
 
 ### Modifica dettagli report {#edit-report-details}
 
-Per pianificare il report per una data diversa, passare alla sezione **[!UICONTROL Dettagli report]**. Selezionare l&#39;opzione della data di esecuzione corrente, quindi utilizzare il calendario per scegliere la data desiderata.
+Per pianificare il report per una data diversa, passare alla sezione **[!UICONTROL Dettagli report]**. Select l&#39;opzione della data di esecuzione corrente, quindi utilizzare il calendario per scegliere la data desiderata.
 
 ![La finestra di dialogo Modifica report di misurazione evidenzia il calendario della data di esecuzione del report.](/help/assets/collaborate/measure/edit-report-run-date.png)
 
