@@ -29,7 +29,7 @@ Identifica un account Collaboration esistente nella tua organizzazione da utiliz
 
 ## Creare un account figlio {#create-a-child-account}
 
-Apri il flusso di lavoro di configurazione dell&#39;account [](/help/guide/setup/onboard-account.md#set-up-account). In **[!UICONTROL Dettagli]**, immettere un **[!UICONTROL Nome account]** e selezionare **[!UICONTROL Ruolo]** e **[!UICONTROL Settore]**.
+Apri il flusso di lavoro di configurazione dell&#39;account [&#128279;](/help/guide/setup/onboard-account.md#set-up-account). In **[!UICONTROL Dettagli]**, immettere un **[!UICONTROL Nome account]** e selezionare **[!UICONTROL Ruolo]** e **[!UICONTROL Settore]**.
 
 Quindi, seleziona l&#39;account identificato da **[!UICONTROL Account padre]**.
 
